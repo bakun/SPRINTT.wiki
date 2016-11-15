@@ -1,6 +1,7 @@
 #title
 
 [link to bottom](#dajia)
+[Link to Universal in Code](/text.md/#Universal)
 
 In 1953 Shoghi Effendi, the Guardian of the Bahá’í Faith, included as one of the goals of his Ten Year Plan the preparation of a Synopsis and Codification of the Laws and Ordinances of the Kitáb-i-Aqdas as an essential prelude to its translation. He himself worked on the codification, but had not finished it when he died in 1957. 
 
